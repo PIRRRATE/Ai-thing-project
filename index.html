@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to AI Thing</h1>
+  <p>The AI can detect:</p>
+  <ul style="list-style:none">    
+    <li>Phone</li>
+    <li>Charger</li>
+    <li>Chicken Trash Can</li>
+  </ul>
+ <p>Accuracy:</p>
+ <table border="1">
+   
+ <tr>
+ <th>Object</th>
+ <th>Accuracy</th>
+ </tr>
+
+ <tr>
+ <td id="tableObject">None</td>
+ <td id="tableAccuracy">0%</td>
+ </tr>
+  
+</table>
+ 
+ <div id="canvasContainer"></div>
+
+ <script src='https://cdnjs.cloudfare.com/ajax/libs/p5.js/1.4.0/p5.js'></script>
+ <script src='https://unpkg.com/ml5@0.12.2/dist/ml5.min.js'></script>
+ <script src='script.js'></script>
+</body>
+</html>
